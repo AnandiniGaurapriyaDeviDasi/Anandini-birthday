@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eadcf5">
+  <title>A birthday letter for Anandini</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .letter-page { min-height: calc(100vh - 76px); display: grid; place-items: center; padding: 55px 20px; }
+    .letter-paper { width: min(720px, 100%); background: #fffdfd; padding: clamp(28px, 7vw, 66px); border: 1px solid #eee4f3; border-radius: 4px; box-shadow: 0 20px 60px rgba(73,43,91,.09); position: relative; }
+    .letter-paper:before { content: "♡"; position: absolute; top: 18px; right: 23px; color: #d4bfdf; font-size: 22px; }
+    .letter-paper h1 { font: 400 clamp(38px, 7vw, 55px) "Great Vibes", cursive; color: var(--purple); margin: 0 0 8px; }
+    .letter-paper .to { color: #a18cab; text-transform: uppercase; letter-spacing: .18em; font-size: 10px; }
+    .letter-body { white-space: pre-wrap; color: #65556d; font: 15px/2 var(--sans); margin: 34px 0; }
+    .letter-signoff { color: #8d6aa1; font: italic 17px var(--serif); }
+    .back-link { display: inline-block; margin-top: 25px; text-decoration: none; color: var(--purple); font-size: 12px; border-bottom: 1px solid #c7acd8; padding-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="menu-button" href="index.html" aria-label="Back to home" style="text-decoration:none;color:#60377d;font-size:23px">←</a>
+    <a class="header-title" href="index.html">Happy Birthday Anandini!</a>
+    <span class="header-heart">♡</span>
+  </header>
+  <main class="letter-page">
+    <article class="letter-paper">
+      <p class="to">A birthday letter, written with love</p>
+      <h1 id="senderName">A little note for you</h1>
+      <p class="letter-body" id="letterBody"></p>
+      <p class="letter-signoff">With love, always ♡</p>
+      <a class="back-link" href="index.html">← Back to the celebration</a>
+    </article>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const requestedName = params.get("name") || "A friend";
+    const safeName = people.includes(requestedName) ? requestedName : "A friend";
+    document.getElementById("senderName").textContent = safeName;
+    document.getElementById("letterBody").textContent = letters[safeName] || "A birthday message will be added here soon.";
+    document.title = `${safeName}'s letter for Anandini`;
+  </script>
+</body>
+</html>

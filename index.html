@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eadcf5">
+  <meta name="description" content="A birthday celebration for Anandini, made with love.">
+  <title>Happy Birthday Anandini!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-button" id="menuOpen" aria-label="Open birthday letters menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="header-title" href="index.html">Happy Birthday Anandini!</a>
+    <span class="header-heart" aria-hidden="true">♡</span>
+  </header>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-top">
+      <div>
+        <p class="eyebrow">A little love, from everyone</p>
+        <h2>Birthday Letters</h2>
+      </div>
+      <button class="close-button" id="menuClose" aria-label="Close menu">×</button>
+    </div>
+    <p class="drawer-intro">Choose a name to read their message for Anandini.</p>
+    <nav id="letterNavigation" class="letter-navigation" aria-label="Birthday letters"></nav>
+    <div class="drawer-footer">Made with love ♡</div>
+  </aside>
+
+  <main>
+    <section class="hero section-wrap">
+      <p class="eyebrow">A SPECIAL DAY · A SPECIAL SOUL</p>
+      <h1>For the beautiful soul<br><span>that is Anandini</span></h1>
+      <p class="hero-copy">A collection of memories, laughter, little moments and lots of love.</p>
+      <a class="text-link" href="#memories">Let's celebrate <span>↓</span></a>
+    </section>
+
+    <section class="section-wrap memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">THE PHOTO ALBUM</p>
+        <h2>Moments to keep forever</h2>
+        <p>Some memories are simply too lovely not to revisit.</p>
+      </div>
+      <div class="slideshow" aria-label="Automatically changing photo slideshow">
+        <img id="slideshowImage" src="assets/photos/photo-01.webp" alt="A birthday memory of Anandini">
+        <div class="slide-shade"></div>
+        <div class="slide-caption">
+          <span class="slide-kicker">LITTLE MOMENTS, BIG MEMORIES</span>
+          <span id="slideCounter">01 / 02</span>
+        </div>
+        <button class="slide-arrow prev" id="previousPhoto" aria-label="Previous photo">‹</button>
+        <button class="slide-arrow next" id="nextPhoto" aria-label="Next photo">›</button>
+      </div>
+      <div class="slide-dots" id="slideDots" aria-label="Choose a photo"></div>
+      <p class="small-note">The pictures change automatically every two seconds. You can also use the arrows.</p>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span>
+      <p>Some people make the world brighter just by being in it.</p>
+      <span class="quote-signoff">And you're one of them, Anandini. ♡</span>
+    </section>
+
+    <section class="section-wrap video-section" id="videos">
+      <div class="section-heading">
+        <p class="eyebrow">PRESS PLAY ON THE MEMORIES</p>
+        <h2>Little videos, endless smiles</h2>
+        <p>Relive the moments, right here on this page.</p>
+      </div>
+      <div id="videoGallery" class="video-gallery"></div>
+      <p class="small-note">Add your video files to <code>assets/videos</code> and update the list in <code>script.js</code>. Videos play inside this website.</p>
+    </section>
+
+    <section class="letters-invite">
+      <div class="section-wrap invite-inner">
+        <p class="eyebrow">WORDS FROM YOUR PEOPLE</p>
+        <h2>14 people. Countless reasons to celebrate you.</h2>
+        <p>There are stories, wishes and heartfelt words waiting for you.</p>
+        <button class="primary-button" id="openLetters">Read your birthday letters <span>♡</span></button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-flower">✿</div>
+      <p>With all our love,</p>
+      <h2>Anandini, you are loved.</h2>
+      <span>Made especially for your birthday · ♡</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
