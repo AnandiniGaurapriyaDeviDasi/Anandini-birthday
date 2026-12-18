@@ -1,4 +1,10 @@
-* { box-sizing: border-box; }
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
 :root {
   --lavender: #f8f4fb;
   --lavender-deep: #eadcf5;
@@ -10,81 +16,864 @@
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
-html { scroll-behavior: smooth; scroll-padding-top: 92px; }
-body { margin: 0; background: var(--lavender); color: var(--purple-dark); font-family: var(--sans); }
-button, a { font: inherit; }
-a { color: inherit; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  margin: 0;
+  background: var(--lavender);
+  color: var(--purple-dark);
+  font-family: var(--sans);
+}
+
+button, a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+
+/* =====================================
+   WEBSITE HEADER
+   ===================================== */
+
 .site-header {
-  position: sticky; top: 0; z-index: 20; height: 76px; display: grid;
-  grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 clamp(18px, 5vw, 64px);
-  background: rgba(234, 220, 245, .96); border-bottom: 1px solid rgba(96,55,125,.12);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 76px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 clamp(18px, 5vw, 64px);
+  background: rgba(234, 220, 245, .96);
+  border-bottom: 1px solid rgba(96,55,125,.12);
   backdrop-filter: blur(12px);
 }
-.menu-button { justify-self: start; width: 42px; height: 42px; border: 0; background: transparent; cursor: pointer; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 8px; }
-.menu-button span { display: block; width: 23px; height: 2px; background: var(--purple); border-radius: 4px; }
-.header-title { text-decoration: none; color: var(--purple-dark); font: 400 clamp(27px, 4vw, 39px)/1 "Great Vibes", cursive; white-space: nowrap; }
-.header-heart { justify-self: end; color: var(--purple-mid); font-size: 27px; }
-.section-wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
-.hero { text-align: center; padding: 94px 0 76px; }
-.eyebrow { color: var(--purple-mid); font-size: 10px; font-weight: 700; letter-spacing: .2em; margin: 0 0 17px; }
-.hero h1 { font: 500 clamp(38px, 6vw, 66px)/1.15 var(--serif); margin: 0; color: var(--purple-dark); }
-.hero h1 span { color: #956eae; font-style: italic; }
-.hero-copy { color: var(--muted); font-size: 15px; margin: 20px auto 27px; max-width: 480px; line-height: 1.8; }
-.text-link { display: inline-flex; gap: 12px; align-items: center; color: var(--purple); text-decoration: none; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid #c7acd8; padding-bottom: 7px; }
-.memories-section { padding: 35px 0 88px; }
-.section-heading { text-align: center; margin-bottom: 30px; }
-.section-heading h2, .invite-inner h2 { font: 500 clamp(28px, 4vw, 42px)/1.2 var(--serif); margin: 0 0 12px; color: var(--purple-dark); }
-.section-heading > p:last-child, .invite-inner > p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.7; margin: 0; }
-.slideshow { position: relative; width: min(780px, 100%); height: clamp(320px, 58vw, 570px); margin: auto; overflow: hidden; border-radius: 13px; background: #e7dbea; box-shadow: 0 18px 50px rgba(73,43,91,.13); }
-.slideshow img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 35%; transition: opacity .45s ease; }
-.slideshow img.fade { opacity: .25; }
-.slide-shade { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(35,18,45,.52)); pointer-events: none; }
-.slide-caption { position: absolute; bottom: 20px; left: 23px; right: 23px; display: flex; justify-content: space-between; color: white; font-size: 10px; letter-spacing: .13em; }
-.slide-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 39px; height: 39px; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; background: rgba(255,255,255,.72); color: var(--purple-dark); font-size: 28px; line-height: 1; cursor: pointer; }
-.slide-arrow.prev { left: 15px; } .slide-arrow.next { right: 15px; }
-.slide-dots { display: flex; justify-content: center; gap: 8px; margin: 18px 0 9px; }
-.slide-dot { width: 7px; height: 7px; border: 0; border-radius: 50%; background: #d5c2df; padding: 0; cursor: pointer; }
-.slide-dot.active { background: var(--purple); transform: scale(1.25); }
-.small-note { text-align: center; color: #a08eaa; font-size: 11px; line-height: 1.7; }
-.quote-band { background: #eee4f4; text-align: center; padding: 65px 20px; }
-.quote-mark { color: #a783bc; font: 70px/ .7 var(--serif); }
-.quote-band p { font: italic 500 clamp(23px, 4vw, 34px)/1.4 var(--serif); max-width: 660px; margin: 15px auto; color: var(--purple-dark); }
-.quote-signoff { color: var(--purple-mid); font-size: 12px; letter-spacing: .04em; }
-.video-section { padding: 85px 0; }
-.video-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-.video-card { background: white; border: 1px solid #eee4f3; border-radius: 12px; padding: 12px; box-shadow: 0 10px 28px rgba(73,43,91,.06); }
-.video-card video { display: block; width: 100%; max-height: 380px; background: #21182a; border-radius: 8px; }
-.video-card h3 { font: 500 17px var(--serif); margin: 12px 4px 3px; color: var(--purple-dark); }
-.video-placeholder { padding: 28px; text-align: center; border: 1px dashed #cbb6d8; border-radius: 12px; color: var(--muted); line-height: 1.8; font-size: 13px; }
-.letters-invite { background: linear-gradient(135deg, #e9d9f2, #f2eaf7); padding: 76px 0; text-align: center; }
-.invite-inner { max-width: 680px; }
-.invite-inner h2 { margin-bottom: 13px; }
-.primary-button { margin-top: 25px; padding: 14px 22px; border: 0; border-radius: 30px; background: var(--purple); color: white; cursor: pointer; box-shadow: 0 8px 20px rgba(72,35,95,.18); }
-.primary-button span { padding-left: 9px; }
-.site-footer { text-align: center; padding: 55px 20px 45px; }
-.footer-flower { color: #a27bb7; font-size: 28px; }
-.site-footer p { color: var(--muted); font-size: 12px; margin: 12px 0 4px; }
-.site-footer h2 { font: 400 36px "Great Vibes", cursive; color: var(--purple); margin: 0 0 14px; }
-.site-footer > span { color: #aa9bb2; font-size: 10px; letter-spacing: .08em; }
-.scrim { position: fixed; inset: 0; z-index: 29; background: rgba(33,18,42,.35); opacity: 0; visibility: hidden; transition: .25s; }
-.drawer { position: fixed; z-index: 30; inset: 0 auto 0 0; width: min(365px, 88vw); padding: 29px 25px 20px; background: #fbf8fd; box-shadow: 12px 0 40px rgba(42,20,55,.12); transform: translateX(-105%); transition: transform .3s ease; display: flex; flex-direction: column; }
-.drawer.open { transform: translateX(0); }
-.scrim.show { opacity: 1; visibility: visible; }
-.drawer-top { display: flex; justify-content: space-between; align-items: flex-start; }
-.drawer-top h2 { font: 500 29px var(--serif); margin: 0; color: var(--purple-dark); }
-.drawer-top .eyebrow { margin-bottom: 9px; }
-.close-button { border: 0; background: transparent; color: var(--purple); font-size: 31px; cursor: pointer; line-height: 1; }
-.drawer-intro { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 14px 0 17px; }
-.letter-navigation { overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 2px 2px 15px; }
-.letter-navigation a { text-decoration: none; padding: 11px 12px; border: 1px solid #eee5f2; border-radius: 8px; color: #694782; background: white; font-size: 12px; transition: .2s; }
-.letter-navigation a:hover { background: #eee3f5; border-color: #d7c1e3; }
-.drawer-footer { border-top: 1px solid #eee5f2; padding-top: 14px; color: #a48bb2; font: 20px "Great Vibes", cursive; text-align: center; }
+
+.menu-button {
+  justify-self: start;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+}
+
+.menu-button span {
+  display: block;
+  width: 23px;
+  height: 2px;
+  background: var(--purple);
+  border-radius: 4px;
+}
+
+.header-title {
+  text-decoration: none;
+  color: var(--purple-dark);
+  font: 600 clamp(27px, 4vw, 39px)/1 "Dancing Script", cursive;
+  white-space: nowrap;
+}
+
+.header-heart {
+  justify-self: end;
+  color: var(--purple-mid);
+  font-size: 27px;
+}
+
+
+/* =====================================
+   HOMEPAGE WELCOME SECTION
+   ===================================== */
+
+.section-wrap {
+  width: min(1080px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 94px 0 76px;
+}
+
+.eyebrow {
+  color: var(--purple-mid);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  margin: 0 0 17px;
+}
+
+.hero h1 {
+  font: 500 clamp(38px, 6vw, 66px)/1.15 var(--serif);
+  margin: 0;
+  color: var(--purple-dark);
+}
+
+.hero h1 span {
+  color: #956eae;
+  font-style: italic;
+}
+
+.hero-copy {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 20px auto 27px;
+  max-width: 480px;
+  line-height: 1.8;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--purple);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #c7acd8;
+  padding-bottom: 7px;
+}
+
+
+/* =====================================
+   HOMEPAGE PHOTO SLIDESHOW
+   ===================================== */
+
+.memories-section {
+  padding: 35px 0 88px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.invite-inner h2 {
+  font: 500 clamp(28px, 4vw, 42px)/1.2 var(--serif);
+  margin: 0 0 12px;
+  color: var(--purple-dark);
+}
+
+.section-heading > p:last-child,
+.invite-inner > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.slideshow {
+  position: relative;
+  width: min(780px, 100%);
+  height: clamp(320px, 58vw, 570px);
+  margin: auto;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #e7dbea;
+  box-shadow: 0 18px 50px rgba(73,43,91,.13);
+}
+
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center 35%;
+  transition: opacity .45s ease;
+}
+
+.slideshow img.fade {
+  opacity: .25;
+}
+
+.slide-shade {
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(
+    transparent,
+    rgba(35,18,45,.52)
+  );
+  pointer-events: none;
+}
+
+.slide-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 23px;
+  right: 23px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 10px;
+  letter-spacing: .13em;
+}
+
+.slide-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255,255,255,.65);
+  border-radius: 50%;
+  background: rgba(255,255,255,.72);
+  color: var(--purple-dark);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slide-arrow.prev {
+  left: 15px;
+}
+
+.slide-arrow.next {
+  right: 15px;
+}
+
+.slide-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 9px;
+}
+
+.slide-dot {
+  width: 7px;
+  height: 7px;
+  border: 0;
+  border-radius: 50%;
+  background: #d5c2df;
+  padding: 0;
+  cursor: pointer;
+}
+
+.slide-dot.active {
+  background: var(--purple);
+  transform: scale(1.25);
+}
+
+.small-note {
+  text-align: center;
+  color: #a08eaa;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+
+/* =====================================
+   HOMEPAGE QUOTE SECTION
+   ===================================== */
+
+.quote-band {
+  background: #f2f0f3;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.quote-mark {
+  color: #a783bc;
+  font: 70px/.7 var(--serif);
+}
+
+.quote-band p {
+  font: italic 500 clamp(23px, 4vw, 34px)/1.4 var(--serif);
+  max-width: 660px;
+  margin: 15px auto;
+  color: var(--purple-dark);
+}
+
+.quote-signoff {
+  color: var(--purple-mid);
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+
+
+/* =====================================
+   HOMEPAGE VIDEO SECTION
+   ===================================== */
+
+.video-section {
+  padding: 85px 0;
+}
+
+.video-gallery {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+  gap: 20px;
+}
+
+.video-card {
+  background: white;
+  border: 1px solid #eee4f3;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 10px 28px rgba(73,43,91,.06);
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  background: #21182a;
+  border-radius: 8px;
+}
+
+.video-card h3 {
+  font: 500 17px var(--serif);
+  margin: 12px 4px 3px;
+  color: var(--purple-dark);
+}
+
+.video-placeholder {
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed #cbb6d8;
+  border-radius: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+
+/* =====================================
+   HOMEPAGE LETTERS INVITATION
+   ===================================== */
+
+.letters-invite {
+  background: linear-gradient(
+    135deg,
+    #e9d9f2,
+    #f2eaf7
+  );
+  padding: 76px 0;
+  text-align: center;
+}
+
+.invite-inner {
+  max-width: 680px;
+}
+
+.invite-inner h2 {
+  margin-bottom: 13px;
+}
+
+.primary-button {
+  margin-top: 25px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--purple);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(72,35,95,.18);
+}
+
+.primary-button span {
+  padding-left: 9px;
+}
+
+
+/* =====================================
+   HOMEPAGE FOOTER
+   ===================================== */
+
+.site-footer {
+  text-align: center;
+  padding: 55px 20px 45px;
+}
+
+.footer-flower {
+  color: #a27bb7;
+  font-size: 28px;
+}
+
+.site-footer p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 12px 0 4px;
+}
+
+.site-footer h2 {
+  font: 600 36px "Dancing Script", cursive;
+  color: var(--purple);
+  margin: 0 0 14px;
+}
+
+.site-footer > span {
+  color: #aa9bb2;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+
+/* =====================================
+   HAMBURGER SIDE MENU
+   ===================================== */
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 29;
+  background: rgba(33,18,42,.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: .25s;
+}
+
+.drawer {
+  position: fixed;
+  z-index: 30;
+  inset: 0 auto 0 0;
+  width: min(365px, 88vw);
+  padding: 29px 25px 20px;
+  background: #fbf8fd;
+  box-shadow: 12px 0 40px rgba(42,20,55,.12);
+  transform: translateX(-105%);
+  transition: transform .3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer.open {
+  transform: translateX(0);
+}
+
+.scrim.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.drawer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.drawer-top h2 {
+  font: 500 29px var(--serif);
+  margin: 0;
+  color: var(--purple-dark);
+}
+
+.drawer-top .eyebrow {
+  margin-bottom: 9px;
+}
+
+.close-button {
+  border: 0;
+  background: transparent;
+  color: var(--purple);
+  font-size: 31px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.drawer-intro {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 14px 0 17px;
+}
+
+.letter-navigation {
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 2px 2px 15px;
+}
+
+.letter-navigation a {
+  text-decoration: none;
+  padding: 11px 12px;
+  border: 1px solid #eee5f2;
+  border-radius: 8px;
+  color: #694782;
+  background: white;
+  font-size: 12px;
+  transition: .2s;
+}
+
+.letter-navigation a:hover {
+  background: #eee3f5;
+  border-color: #d7c1e3;
+}
+
+.drawer-footer {
+  border-top: 1px solid #eee5f2;
+  padding-top: 14px;
+  color: #a48bb2;
+  font: 500 20px "Dancing Script", cursive;
+  text-align: center;
+}
+
+
+/* =====================================
+   HOMEPAGE MOBILE SETTINGS
+   ===================================== */
+
 @media (max-width: 600px) {
-  .site-header { height: 66px; padding-inline: 12px; }
-  .header-title { font-size: 27px; }
-  .header-heart { font-size: 21px; }
-  .hero { padding: 70px 0 58px; }
-  .slideshow { height: 430px; }
-  .slide-caption { left: 14px; right: 14px; bottom: 15px; font-size: 8px; }
-  .video-section { padding: 65px 0; }
+
+  .site-header {
+    height: 66px;
+    padding-inline: 12px;
+  }
+
+  .header-title {
+    font-size: 27px;
+  }
+
+  .header-heart {
+    font-size: 21px;
+  }
+
+  .hero {
+    padding: 70px 0 58px;
+  }
+
+  .slideshow {
+    height: 430px;
+  }
+
+  .slide-caption {
+    left: 14px;
+    right: 14px;
+    bottom: 15px;
+    font-size: 8px;
+  }
+
+  .video-section {
+    padding: 65px 0;
+  }
+
+}
+
+
+/* =====================================
+   INDIVIDUAL TRIBUTE PAGES
+   ===================================== */
+
+.tribute-page [hidden] {
+  display: none !important;
+}
+
+.tribute-page {
+  width: min(820px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 55px 0 30px;
+}
+
+.tribute-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.tribute-heading h1 {
+  font-family: "Dancing Script", cursive;
+  font-weight: 600;
+  font-size: clamp(38px, 7vw, 58px);
+  color: var(--purple-dark);
+  margin: 10px 0;
+}
+
+.tribute-heading > p:last-child {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+#tributeError {
+  text-align: center;
+  color: var(--muted);
+}
+
+
+/* =====================================
+   INDIVIDUAL BIRTHDAY LETTER
+   ===================================== */
+
+.tribute-letter {
+  background: #fffdfd;
+  border: 1px solid #eee4f3;
+  border-radius: 15px;
+  padding: clamp(24px, 6vw, 48px);
+  margin-bottom: 45px;
+  box-shadow: 0 15px 40px rgba(73,43,91,.08);
+}
+
+.tribute-letter h2 {
+  font-family: "Dancing Script", cursive;
+  font-weight: 600;
+  font-size: clamp(30px, 5vw, 39px);
+  text-align: center;
+  color: var(--purple);
+  margin: 0 0 20px;
+}
+
+.tribute-divider {
+  width: 80px;
+  height: 1px;
+  background: #cfb6df;
+  margin: 20px auto 28px;
+}
+
+.letter-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.9;
+  color: #65556d;
+}
+
+
+/* =====================================
+   INDIVIDUAL BIRTHDAY VIDEO
+   ===================================== */
+
+.tribute-video {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tribute-video h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(23px, 4vw, 32px);
+  color: var(--purple-dark);
+  margin: 0 0 22px;
+}
+
+.tribute-video video {
+  display: block;
+  width: 100%;
+  max-height: 560px;
+  margin: 0 auto;
+  background: #21182a;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(73,43,91,.12);
+}
+
+
+/* =====================================
+   ANANDINI'S SURPRISE MESSAGE
+   ===================================== */
+
+.surprise-panel {
+  background: linear-gradient(
+    135deg,
+    #e9d9f2,
+    #f2eaf7
+  );
+  border: 1px solid #dbc5e8;
+  border-radius: 18px;
+  padding: clamp(25px, 6vw, 48px);
+  margin-bottom: 55px;
+  box-shadow: 0 15px 40px rgba(73,43,91,.08);
+}
+
+.surprise-heart {
+  font-size: 40px;
+  text-align: center;
+  color: #956eae;
+  margin-bottom: 12px;
+}
+
+.surprise-panel .eyebrow {
+  text-align: center;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.surprise-panel h2 {
+  font-family: "Dancing Script", cursive;
+  font-weight: 600;
+  font-size: clamp(31px, 6vw, 46px);
+  color: var(--purple-dark);
+  text-align: center;
+  margin: 10px 0;
+}
+
+.surprise-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.9;
+  color: #594064;
+}
+
+
+/* =====================================
+   INDIVIDUAL PHOTO ALBUM
+   ===================================== */
+
+.tribute-memories {
+  margin-bottom: 45px;
+}
+
+.tribute-memories .slideshow {
+  width: 100%;
+  height: clamp(320px, 65vw, 570px);
+  background: #e7dbea;
+  border-radius: 14px;
+}
+
+.tribute-memories .slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.tribute-memories .slide-dots {
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.tribute-memories .slide-dot {
+  width: 9px;
+  height: 9px;
+  transition: background .2s, transform .2s;
+}
+
+
+/* =====================================
+   INDIVIDUAL PAGE FOOTER
+   ===================================== */
+
+.tribute-footer {
+  text-align: center;
+  padding: 20px 0 35px;
+}
+
+.tribute-footer p {
+  font-family: "Dancing Script", cursive;
+  font-size: 25px;
+  color: var(--purple);
+  margin: 10px 0 20px;
+}
+
+.tribute-footer .back-link {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 12px;
+  color: var(--purple);
+  border-bottom: 1px solid #c7acd8;
+  padding-bottom: 6px;
+}
+
+
+/* =====================================
+   PREVIOUS AND NEXT LETTER NAVIGATION
+   ===================================== */
+
+.tribute-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 15px;
+  margin: 30px 0 25px;
+}
+
+.letter-nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.5;
+  transition: background .25s, transform .25s;
+}
+
+.previous-letter {
+  background: transparent;
+  border: 1px solid #cfb6df;
+  color: var(--purple);
+}
+
+.previous-letter:hover {
+  background: #eadcf5;
+  transform: translateX(-3px);
+}
+
+.next-letter {
+  background: var(--purple);
+  border: 1px solid var(--purple);
+  color: white;
+  box-shadow: 0 6px 18px rgba(72,35,95,.12);
+}
+
+.next-letter:hover {
+  background: var(--purple-dark);
+  transform: translateX(3px);
+}
+
+
+/* =====================================
+   INDIVIDUAL PAGE MOBILE SETTINGS
+   ===================================== */
+
+@media (max-width: 600px) {
+
+  .tribute-page {
+    padding-top: 35px;
+  }
+
+  .tribute-heading {
+    margin-bottom: 30px;
+  }
+
+  .tribute-letter,
+  .surprise-panel {
+    padding: 25px 22px;
+  }
+
+  .letter-body,
+  .surprise-body {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .tribute-memories .slideshow {
+    height: 420px;
+  }
+
+  .tribute-video video {
+    max-height: 480px;
+  }
+
+  .tribute-navigation {
+    gap: 10px;
+  }
+
+  .letter-nav-button {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 10px;
+    font-size: 11px;
+  }
+
 }
