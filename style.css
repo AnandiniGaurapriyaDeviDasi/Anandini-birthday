@@ -877,3 +877,180 @@ a {
   }
 
 }
+
+/* Original designed birthday letter */
+
+.original-letter {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  line-height: 0;
+  white-space: normal;
+}
+
+.original-letter img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: none;
+  margin: 0;
+}
+
+/* Clickable YouTube link inside Aashna's letter */
+
+.original-letter-link {
+  position: absolute;
+  left: 21.84%;
+  top: 62.83%;
+  width: 56.28%;
+  height: 2.50%;
+  display: block;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.original-letter-link:hover {
+  background: rgba(96, 55, 125, 0.08);
+}
+
+.original-letter-link:focus-visible {
+  outline: 2px solid #956eae;
+}
+
+/* Remove extra padding for designed letters only */
+
+.tribute-letter:has(.original-letter) {
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.tribute-letter:has(.original-letter) .tribute-divider,
+.tribute-letter:has(.original-letter) h2 {
+  display: none;
+}
+
+
+/* ==========================================
+   FLOATING BACKGROUND MUSIC BUTTON
+   ========================================== */
+
+.background-music-button {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 11px 18px;
+
+  background: #f5edf9;
+  color: #60377d;
+
+  border: 1px solid #d5bce4;
+  border-radius: 50px;
+
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(72, 35, 95, 0.15);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.background-music-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(72, 35, 95, 0.22);
+}
+
+
+.background-music-button.music-playing {
+  background: #60377d;
+  color: #ffffff;
+  border-color: #60377d;
+}
+
+
+.background-music-button .music-symbol {
+  display: inline-block;
+  font-size: 19px;
+  line-height: 1;
+}
+
+
+.background-music-button.music-playing .music-symbol {
+  animation: music-note-sway 2s ease-in-out infinite;
+}
+
+
+.background-music-button[hidden] {
+  display: none !important;
+}
+
+
+.background-music-button:focus-visible {
+  outline: 3px solid #b99bd0;
+  outline-offset: 4px;
+}
+
+
+@keyframes music-note-sway {
+
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+
+  50% {
+    transform: rotate(10deg);
+  }
+
+}
+
+
+/* Mobile-friendly music button */
+
+@media (max-width: 600px) {
+
+  .background-music-button {
+    right: 14px;
+    bottom: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    padding: 10px 14px;
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .background-music-button .music-symbol {
+    font-size: 17px;
+  }
+
+}
+
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .background-music-button,
+  .background-music-button .music-symbol {
+    animation: none;
+    transition: none;
+  }
+
+}
