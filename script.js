@@ -30,7 +30,23 @@ GM has chosen her to re-route me and take me back to Goloka ❤️ Anandini has 
 
 All the prayers/blessings that you wish for her. 
 I pray to RRB, Radha Madhav, Banbihariji to guide her to serve GM eternally and achieve her goals 🙏❤️`,
-    surpriseMessage: ""
+    surpriseMessage: `(2020 onwards)
+I don't think she quiet liked me for the first year when she met me and today she could give up her life (and everything else) if i asked for it, no questions asked. And how did that change? From this constant gap to getting so close?? Ofcourse YOGA means UNION. YWY was our bridge. 
+
+It is no longer a secret from her that I attended the one on one personal yoga classes at Vaikuntha house only so that I could serve her water offered to Krsna with Tulsi. She kept dropping subtle hints to me, which I couldn't pick. Perhaps there was this deep desire in her to be unmasked, but lacked courage of confession. And finally came the day when she went all out. completely naked and made such honest brutal admissions that i am still not able to process how she even did that? Who even goes and confesses to the person who is implicated and then seek guidance from them? Now that requires extreme humility, courage and honesty. It took 2 days of hibernation for me to process everything. And then started the journey of transforming lust into love. 21 days workshop. Till date we walk together trying to get closer to eternal love. 
+
+@yasha: you know me in and out. (soul and body) you have directly or indirectly witnessed all my life experiences. the recent ones you witnessed first hand and the old ones you patiently heard my stories. you discover those things about myself which i also don't know. That is how much you think about me. Thank you for being my bestie. baki relations toh aaenge jaenge lekin bestie ka place permanent rehta hai. 
+
+Bg. 4.34
+तद्विद्धि प्रणिपातेन परिप्रश्न‍ेन सेवया ।
+उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः ॥ ३४ ॥
+tad viddhi praṇipātena
+paripraśnena sevayā
+upadekṣyanti te jñānaṁ
+jñāninas tattva-darśinaḥ
+
+Just try to learn the truth by approaching a spiritual master. Inquire from him submissively and render service unto him. The self-realized soul can impart knowledge unto you because he has seen the truth. 
+`
   },
 
   {
@@ -236,7 +252,19 @@ Here’s to more love, more learning, more kirtan, more seva and many more beaut
 May we never lose sight of the ultimate destination — back to Krishna, back to our eternal home, and forever in His loving service.
 
 🙏 Hare Krishna! 🙏`,
-    surpriseMessage: ""
+    surpriseMessage: `When we first met at the cricket pitch, I had no background about your professional designation nor your personal background. You were a complete stranger, no information whatsoever. But still there was a strong pull to serve you, to coach you... I looked forward to our private cricket coaching sessions, where, slowly I got to know more about you as a person and your amazing qualities.
+What impressed me the most was the determination you showed while practicing cricket having no prior experience. When you won the player of the tournament, you proved that with effort comes mercy and that we can achieve perfection with practice. You didn't even realise that you were preaching by your example on the cricket pitch.
+
+Then came the after party when the girls decided to meet for a night over at Vaikuntha house (your first visit there) Being punctual as you are, you arrived before everyone else. Within those extra 15 mins before others came, you shared your life story so comfortably with me and Punya as if you knew us from long before. I was amazed. From then, till date, you have inspired me in ways you don’t even know. I am impressed by the amazing qualities you have (punctuality, enthusiasm, consistency, determination, humility, beauty, generosity, politeness, fun loving….so much more) Your consistent determination is sufficient to achieve the topmost perfection of human life too. Be the amazing person that you are, please don't let anyone or anything change that in you..
+
+CC Madhya 11.50
+এত শুনি’ সার্বভৌম হইলা চিন্তিত ।
+রাজার অনুরাগ দেখি’ হইলা বিস্মিত ॥ ৫০ ॥
+eta śuni’ sārvabhauma ha-ilā cintita
+rājāra anurāga dekhi’ ha-ilā vismita
+
+Hearing King Pratāparudra’s determination, Sārvabhauma Bhaṭṭācārya became thoughtful. Indeed, he was very much astonished to see the King’s determination. 
+`
   },
 
 {
@@ -341,8 +369,6 @@ I first met Jiya at the Kirtan Rasa after party. I wanted to leave but she kept 
 
 @Jiya: Thank you so much for trusting me and allowing me to slowly uncover and heal your deepest emotions. Please chant as many rounds as possible.
 
-Sloka:
-
 <b>Bg. 9.30</b>
 
 अपि चेत्सुदुराचारो भजते मामनन्यभाक् ।
@@ -371,17 +397,44 @@ Even if one commits the most abominable action, if he is engaged in devotional s
   <img src="assets/kalyani/kalyani-wish.png"
        alt="Kalyani's birthday letter for Anandini">
 </div>`,
-    surpriseMessage: ""
+    surpriseMessage: `(2025 onwards..)
+
+Our first meeting was in a car parking…I was touched by her innocence.. within one year I have seen such a transformation in her. I am loving the lioness in her. (Jhansi ki rani as some call it).
+When some Muslim colleagues asked me who is this (pointing at an idol of Krsna on my workdesk) I said He is Krsna. She asked what is so unique about Him. I said He is love personified. And Dr. Kalyani is just a representative of this love personified. She is full of pure love. I am waiting to witness the impact she is about to make on this planet by her pure love (as empowered by Tulsi prabhu)
+Thank you for being my go to colleague for temporary professional venting out, for being the motherly figure in Xpolarity and caring for all of us, for being the strong supporting pillar whenever I need to put my foot down during business arguments and being pure love personified :)
+
+Shloka: CC Antya 7.41
+
+গোপীগণের শুদ্ধপ্রেম ঐশ্বর্যজ্ঞানহীন ।
+প্রেমেতে ভর্ৎসনা করে এই তার চিহ্ন ॥ ৪১ ॥
+
+gopī-gaṇera śuddha-prema aiśvarya-jñāna-hīna
+premete bhartsanā kare ei tāra cihna
+
+Obsessed with pure love, without knowledge of opulences, the gopīs sometimes chastise Kṛṣṇa. That is a symptom of pure ecstatic love.
+`
   },
 
   {
-    name: "Meena mataji",
+    name: "Meena",
     folder: "meena-mataji",
     photos: [],
     video: "assets/meena-mataji/meena-mataji-video.mp4",
-    videoTitle: "A special message from Meena mataji 💜",
+    videoTitle: "A special message from Meena 💜",
     letter: "",
-    surpriseMessage: ""
+    surpriseMessage: `This connection was established on a Wednesday ladies class session on zoom. I still remember the topic i spoke on was 3 modes of material nature. We spoke during the QnA session and Meena asked me where I was located and expressed a desire to meet me in person. I was in Singapore back then, so I thought we could have a personal zoom call before I go to dubai and meet her face to face. Immediately I realised that I had found another gem. A no-nonsense, focussed person. An evolved soul with a good amount of sadhana accumulated and holding vast spiritual knowledge. And that is how she entered this Gopu Vaikuntha family. She would try to attend almost every session where I spoke on various platforms. Finally we met on Dussehra day in October 2024 at Jarna’s place. I stepped in late when the kirtan was going on and tried to find a place to sit. Luckily I found an empty space right beside her. We immediately recognised each other and exchanged pleasantries. She whispered to me “you are more beautiful than you appear online” I tried not to blush. She informed me she would have to leave early and only for her sake, I preponed the Damodar Leela narration before she left. 
+Our connection was on a virtual platform, we met virtually most of the time, our long one on one conversations have also been virtual… I hope and pray that just like this we make a journey together out of this virtual world and go back to the spiritual world together.
+
+Bg. 15.6
+न तद्भ‍ासयते सूर्यो न शशाङ्को न पावक: ।
+यद्ग‍त्वा न निवर्तन्ते तद्धाम परमं मम ॥ ६ ॥
+na tad bhāsayate sūryo
+na śaśāṅko na pāvakaḥ
+yad gatvā na nivartante
+tad dhāma paramaṁ mama
+
+That supreme abode of Mine is not illumined by the sun or moon, nor by fire or electricity. Those who reach it never return to this material world. 
+`
   },
 
   {
@@ -405,7 +458,7 @@ Even if one commits the most abominable action, if he is engaged in devotional s
     letter: "",
     surpriseMessage: `<b>(Nov 2023 onwards..)</b>
 
-I am indebted to you for motivating me for the Govardhan retreat 2025, amongst all other things. Thanks to you, I met so many wonderful devotees from across the world and the experiences with local vrajvasis was heart softening. You are a major instrument in re awakening my forgotten relationship with Govardhan.
+I am indebted to you for motivating me for the Govardhan retreat 2025, amongst all other things. Thanks to you, I met so many wonderful devotees from across the world and the experiences with local vrajvasis was heart softening. You are a major instrument in re-awakening my forgotten relationship with Govardhan.
 
 Confession:
 
@@ -435,7 +488,18 @@ mad-bhaktiṁ labhate parām</i>
     photos: [],
     video: "",
     videoTitle: "",
-    letter: "",
+    letter: `पहली बार देखा एक असीम चैतन्य 
+अब तक न देखा था कही अन्य 
+मुस्कराहट चेहरे  पे थी मंद मंद किंचित 
+जिसे देखतेही मन हो उठता आनंदित 
+गति चलने की हो सकती है मध्यम किसी क्षण 
+किन्तु परिस्थिति का पल में कर लेती है निरिक्षण 
+हर किसी के लिए बन के खड़ी आधारस्तंभ 
+सन्यासी तोह ये नहीं किन्तु मैंने त्याग की व्याख्या इन्हीसे सीखना की आरम्भ 
+गुरु से करती है अपरम्पार भाक्ति 
+केवल ये एक हो सकती है इनकी आसक्ति 
+आज़ है अंजलि का जन्मा दिन 
+हम सब के लिए आनंदी दिन आनंदी दिन`,
    surpriseMessage: `<b>(2026 onwards…)</b>
 
 I met Sullu at a volunteering event in Ajman to serve the stranded tourists in UAE who couldn’t go back to India thanks to the air space closure during the Middle East Conflict. Only a few words were exchanged during the long drive to Ajman and back… aur ab?? :D 😊 Sullu is blessed by Radharani with her culinary skills. It is said that the way to a man’s heart is through his stomach. Sullu applies this on all souls.
@@ -528,7 +592,7 @@ O most munificent incarnation! You are Kṛṣṇa Himself appearing as Śrī K�
   {
     name: "Dimple",
     folder: "dimple",
-    photos: [],
+    photos: ["assets/dimple/dimple-photo-01.webp"],
     video: "",
     videoTitle: "",
     letter: `Happy Birthday, Aanandini! 🎂🎉
@@ -896,7 +960,26 @@ Manifesting that next year we'll be blowing out your birthday candles together!
 Have the best birthday ever! Love you loads but no hugs and no kisses, I’m saving those for someone else 🤓😎😂😂
 
 P.S. You know I’m terrible at expressing my feelings, so I took ChatGPT’s help to put all this into words. 😂😂 Don’t judge me, as the feelings are 100% mine! 😂`,
-    surpriseMessage: ""
+    surpriseMessage: `<b>(1st Jan 2021 onwards..)</b>
+
+Heena ke sath bro code ka relation hai..jitna deep bond heena k sath hai utna deep bond Samar k saath hai..ASH group…Those memories are one of the most cherished amongst this lifetime.. the airport welcome. the birthday travel, the bhajiyas, the grocery shopping, the sickness. the nazar nikalna and the Singapore stay plans which never fructified..everything was just perfect..
+
+And the recent shadowing in Dubai..ufff.. Itna saara toh koi tab hi kar sakta hai if you are in love with me.. so are you??? Kabhi koi haadsa nai hua tere sath isliye I am doubtful….
+
+Shloka: <b>Bg. 9.22</b>
+
+अनन्याश्चिन्तयन्तो मां ये जना: पर्युपासते ।
+
+तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥ २२ ॥
+
+<i>ananyāś cintayanto māṁ
+ye janāḥ paryupāsate
+teṣāṁ nityābhiyuktānāṁ
+yoga-kṣemaṁ vahāmy aham</i>
+
+But those who always worship Me with exclusive devotion, meditating on My transcendental form – to them I carry what they lack, and I preserve what they have.
+
+<a href="https://vedabase.io/en/library/bg/9/22/" target="_blank" rel="noopener noreferrer">https://vedabase.io/en/library/bg/9/22/</a>`,
   },
 
   {
@@ -1003,11 +1086,43 @@ On your birthday, my biggest prayer is that Krishna blesses you with endless joy
  Happy Birthday,  anu -
 Small 1 (sabki dadi amma) 🎂🥳🎁✨🌟💞❤️
 Be blessed always 🙏✨️`,
-    surpriseMessage: ""
+    surpriseMessage: `I have been trying to find the right words for a long time, and I think no words are enough for what you have meant to me. Yours is the only write up jahan Anandini Intelligence ko be artificial intelligence ka help lena pada..
+
+I remember running to you in school, crying, whenever something had gone wrong. Once Amanda took my eraser, and I went straight to you. You scolded her first, and you made sure she knew she had done wrong. Then you became friendly with the whole class, and you started doing impressions of our teachers in front of everyone, asking them to guess which teacher it was. Within minutes, the room that had felt so heavy was full of laughter. That is your gift: you walk into a heavy room and make it light. As you rightly say, tere wajah se hi humare life mein entertainment hai..
+
+Your laughter is the same even now. You laugh so loudly and so freely that people start laughing just from watching you. I have learned that you carry a whole storm inside, and yet again and again you choose to make the people around you feel light. I don't think you realize how much strength that takes. Your heart is so soft that you cry at funny animation movies on a flight, and yet you can make everyone else laugh. (bhajiya incicdent 😂)
+
+When I couldn't finish my exam paper and came to you in tears, you calmed me down. I still remember that hug, I was so small, my arms barely reached your tummy.
+
+I also remember the rainy day you slipped on the slippery ground and Nestor laughed at you. I was tiny and he was so big, but I shouted at him to stop. I think that moment showed me something I have felt all my life: I cannot bear to see anyone mock you, laugh at you, or put you down. I always want to lift you up. I have never wanted to see you down.
+
+You were often away during our childhood, and you missed many of the days when Sonu and I played together. Even so, you have been a second mother to us both. I remember the dal rice you shaped into laddoo forms so that we would eat, and how you fed us with your own hands.
+
+You came to support me for an entire month in Singapore during my migration. That helped alott.
+
+Even though you are my elder sister, you have often come to me for guidance, as though I were the elder one. Such is your humility. Whereas the fact is, what I am today, uska lots of credit goes to you. I learnt from your experiences and avoided those pitfalls where you fell and got out of.. saved so much time and energy for me. Thank you for always being there.
+
+I pray that you grow closer to Krishna and that your life becomes rich in every way, spiritually and materially.
+
+Shloka:
+
+<b>ŚB 2.3.10</b>
+
+अकाम: सर्वकामो वा मोक्षकाम उदारधी: ।
+तीव्रेण भक्तियोगेन यजेत पुरुषं परम् ॥ १० ॥
+
+<i>akāmaḥ sarva-kāmo vā
+mokṣa-kāma udāra-dhīḥ
+tīvreṇa bhakti-yogena
+yajeta puruṣaṁ param</i>
+
+A person who has broader intelligence, whether he be full of all material desire, without any material desire, or desiring liberation, must by all means worship the supreme whole, the Personality of Godhead.
+
+<a href="https://vedabase.io/en/library/sb/2/3/10/" target="_blank" rel="noopener noreferrer">https://vedabase.io/en/library/sb/2/3/10/</a>`
   },
 
   {
-    name: "Lokapallika",
+    name: "Lokapalika",
     folder: "lokapallika",
     photos: [
   "assets/lokapallika/lokapallika-photo-01.webp",
@@ -1018,7 +1133,7 @@ Be blessed always 🙏✨️`,
 ],
     video: "",
     videoTitle: "A special message from Lokapallika 💜",
-    letter: `Hare Krishna Anandini 💕🥰.  Wish u a very happy Krishna Conscious birthday😘 🎂 🎈🎂🎉💐🎂🎉.  May Krishna always shower his unlimited blessings on you and your family. 
+    letter: `Hare Krishna Anandini 💕🥰.  Wish u a very happy Krishna Conscious birthday😘 🎂 🎈🎂🎉💐🎂🎉.  May Krishna always shower his unlimited blessings on you and your family.
     Its Krishna and Guru maharaj s mercy that they have given Anandini Gaurpriya devi dasi to us 🥰😘😘😘😘😘😘😘😘,
 
     <img class="letter-sticker" src="assets/lokapallika/lokapallika-sticker.webp" alt="Sticker">`,
@@ -1030,7 +1145,7 @@ If I were the Krishna in my story, then you would be my Radharani. You are selfl
 
   }
 
-];
+]
 
 
 // ==========================================
@@ -1774,7 +1889,7 @@ const individualMusic = {
   "Aashna": "assets/aashna/aashna-music.mp3",
   "Jiya": "assets/Jiya/Jiya-music.mp3",
   "Kalyani": "assets/kalyani/kalyani-music.mp3",
-  "Meena mataji": "assets/meena-mataji/meena-mataji-music.mp3",
+  "Meena": "assets/meena-mataji/meena-mataji-music.mp3",
   "Surbhi": "assets/surbhi/surbhi-music.mp3",
   "Gauree": "assets/gauree/gauree-music.mp3",
   "Sulakshana": "assets/sulakshana/sulakshana-music.mp3",
@@ -1790,7 +1905,7 @@ const individualMusic = {
   "Heena": "assets/heena/heena-music.mp3",
   "Tatiana": "assets/tania/tania-music.mp3",
   "Kashish": "assets/kashish/kashish-music.mp3",
-  "Lokapallika": "assets/lokapallika/lokapallika-music.mp3"
+  "Lokapalika": "assets/lokapallika/lokapallika-music.mp3"
 };
 
 
@@ -1821,7 +1936,7 @@ const individualMusic = {
   const backgroundMusic = new Audio(musicFile);
 
   backgroundMusic.loop = true;
-  backgroundMusic.volume = 0.25;
+  backgroundMusic.volume = 0.50;
   backgroundMusic.preload = "none";
 
 
