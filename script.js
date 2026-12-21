@@ -13,7 +13,10 @@ const people = [
   "assets/yasha/yasha-photo-01.webp",
   "assets/yasha/yasha-photo-02.webp",
   "assets/yasha/yasha-photo-03.webp",
-  "assets/yasha/yasha-photo-04.webp"
+  "assets/yasha/yasha-photo-04.webp",
+  "assets/yasha/yasha-photo-05.webp",
+  "assets/yasha/yasha-photo-06.webp",
+  "assets/yasha/yasha-photo-07.webp"
 ],
     video: "assets/yasha/yasha-video.mp4",
     letter: `How important is she in my life? 
@@ -92,6 +95,30 @@ The supreme occupation [dharma] for all humanity is that by which men can attain
   },
 
   {
+    name: "Radhika",
+    folder: "radhika",
+    photos: [],
+    video: "",
+    videoTitle: "",
+    letter: "",
+    surpriseMessage: `Her name itself displays the sweetness in her personality. I got connected to Radhika through Bhaveshwari. Unlike others, we already knew that the aim of this meeting is mutual advancement in Krsna consciousness. That car drive to Sunmarke school satsang and the conversations are still fresh in my memory. 
+
+Remember when I was in singapore office and you made an SOS call to me..  On one hand I was happy that u seeked help and put that trust in me but on the other hand my heartbeat raced faster and my worries were at the peak hearing all the vent out...I still remember I was outside the office for hours ensuring that everything is fine. Only till you assured me that everything fell in place in the course of time did my mind go back to ease. I prayed so so much that day. My bond with you became so deep from that time onwards.
+
+Remember that you are special and always in my prayers.
+
+Bg. 5.29
+भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् ।
+सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति ॥ २९ ॥
+bhoktāraṁ yajña-tapasāṁ
+sarva-loka-maheśvaram
+suhṛdaṁ sarva-bhūtānāṁ
+jñātvā māṁ śāntim ṛcchati
+
+A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries.`
+  },
+
+  {
     name: "Vandana",
     folder: "vandana",
     photos: [
@@ -117,6 +144,49 @@ And here are some glimpses with a song dedicated to you...`,
   },
 
   {
+    name: "Pankti",
+    folder: "pankti",
+    photos: [],
+    video: "",
+    videoTitle: "",
+    letter: "",
+    surpriseMessage: `As soon as I read the name Pankti on the larger cricket practice group, I insisted to Poonam that she needs to be in our team. Poonam wondered that even without seeing her skills (or even her face) how can I be so sure of her game? Well we didnt know that this game was arranged by Krsna.. only when we met did we realise that we had a common Krsna connection. A little delicate girl with curly hair walks enters the cricket pitch and becomes my batting partner. I had already visualised Me and Pankti playing the last winning shot during the tournament and running out to other players for celebration of our victory. Dont remember if that materialised exactly.
+
+Then came the stopover at Singapore house when she was travelling to Australia from Dubai. We had some lovely conversations at home and during our walk at the terrace garden.
+
+Although we might not be in touch on a regular basis, we know that we are always connected through our Krsna connection.
+
+Shloka: 
+Bg. 7.3
+मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये ।
+यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वत: ॥ ३ ॥
+manuṣyāṇāṁ sahasreṣu
+kaścid yatati siddhaye
+yatatām api siddhānāṁ
+kaścin māṁ vetti tattvataḥ
+
+Out of many thousands among men, one may endeavor for perfection, and of those who have achieved perfection, hardly one knows Me in truth.`
+  },
+
+  {
+    name: "Humaira",
+    folder: "humaira",
+    photos: [],
+    video: "",
+    videoTitle: "",
+    letter: `Happy birthday wishes to dearest Anu! ❤️
+Pass this to Anu💫
+
+I still remember meeting you at Third Wave Coffee. Everyone was like, “Oh, Anu is coming! Anu is coming!” And I wondered what all the fuss was about. But then I met you, and I understood exactly why!!!!! 
+Now, we eagerly wait for your visits to Mumbai, making sure we catch up, even briefly, and bombard you with all our life updates and endless plans! 😂🫣🫣 What I truly admire about you is your pure heart, your forgiving nature and how you’ve carved your own path while always guiding others… May the light you bring into others’ lives always shine brighter in your own, and may life return all the love and kindness you give, a hundredfold… Here’s to many more coffee dates and “your decaf” of course and our endless conversations!!!🤗
+Stay the beautiful soul you are. Happy birthday, Anu! Lots and lots of love! ❤️
+Huh, I know it was pretty long 🙈 again wishing you a very Happy Birthday and have a blissful year ahead💕
+We’ll meet soon❤️`,
+    surpriseMessage: ""
+
+  },
+
+  {
     name: "Diya",
     folder: "diya",
     photos: [
@@ -136,7 +206,11 @@ And here are some glimpses with a song dedicated to you...`,
   "assets/diya/diya-photo-14.webp",
   "assets/diya/diya-photo-15.webp",
   "assets/diya/diya-photo-16.webp",
-  "assets/diya/diya-photo-17.webp"
+  "assets/diya/diya-photo-17.webp",
+  "assets/diya/diya-photo-18.webp",
+  "assets/diya/diya-photo-19.webp",
+  "assets/diya/diya-photo-20.webp",
+  "assets/diya/diya-photo-21.webp"
 ],
     video: "",
     videoTitle: "A special message from Diya 💜",
@@ -192,7 +266,9 @@ tuṣṭiḥ puṣṭiḥ kṣud-apāyo ’nu-ghāsam`
     photos: [
   "assets/malavika/malavika-photo-01.webp",
   "assets/malavika/malavika-photo-02.webp",
-  "assets/malavika/malavika-photo-03.webp"
+  "assets/malavika/malavika-photo-03.webp",
+  "assets/malavika/malavika-photo-04.webp",
+  "assets/malavika/malavika-photo-05.webp"
 ],
     video: "",
     videoTitle: "A special message from Malavika 💜",
@@ -418,7 +494,7 @@ Obsessed with pure love, without knowledge of opulences, the gopīs sometimes ch
   {
     name: "Meena",
     folder: "meena-mataji",
-    photos: [],
+    photos: ["assets/meena-mataji/meena-mataji-photo-01.webp"],
     video: "assets/meena-mataji/meena-mataji-video.mp4",
     videoTitle: "A special message from Meena 💜",
     letter: "",
@@ -455,7 +531,9 @@ That supreme abode of Mine is not illumined by the sun or moon, nor by fire or e
     photos: [],
     video: "",
     videoTitle: "",
-    letter: "",
+    letter: `Krsna handpicked your association in all of our lives and especially in mine, having prayed deeply for shelter that was pure to the core. It was evident in everyone's eyes yesterday the magnitude of impact you've had, and it speaks volumes for how much love resonates within every fibre of your being. Can't be matched Anandini! And even with these words I don't scrape the surface of gratitude you deserve. please forgive me for this 🙏 And, as you have mentioned, any qualities you see in me are an example of your humility and love. It's your mercy that you choose to see the best even though I'm neck deep in flaws, and it's your leadership attitude to empower me in the ways that you do. And so if whatever you experience around me helps you in your devotional service I'm indebted. But please know that I feel absolutely useless to provide any service to you that is worthy enough for you. And I strive to be dependant on you always, I just might struggle to express this. 
+
+I'm elated that Krsna gave me a chance to win the auction prize I did, and I shall pray that some day this becomes true! It's truly the treasure chest of all wishes anyone could ever ask for (and would be nice to share the time w rest of the gang also so will invite them 🤭). And ofcourse am aware that you actually have realised knowledge of this and me just an educated estimate. Will be a partay!!!! 🥹🙇🏻‍♀️`,
     surpriseMessage: `<b>(Nov 2023 onwards..)</b>
 
 I am indebted to you for motivating me for the Govardhan retreat 2025, amongst all other things. Thanks to you, I met so many wonderful devotees from across the world and the experiences with local vrajvasis was heart softening. You are a major instrument in re-awakening my forgotten relationship with Govardhan.
@@ -532,7 +610,10 @@ A sober person who can tolerate the urge to speak, the mind’s demands, the act
   "assets/chaitanya/chaitanya-photo-02.webp",
   "assets/chaitanya/chaitanya-photo-03.webp",
   "assets/chaitanya/chaitanya-photo-04.webp",
-  "assets/chaitanya/chaitanya-photo-05.webp"
+  "assets/chaitanya/chaitanya-photo-05.webp",
+  "assets/chaitanya/chaitanya-photo-06.webp",
+  "assets/chaitanya/chaitanya-photo-07.webp",
+  "assets/chaitanya/chaitanya-photo-08.webp"
 ],
     video: "assets/chaitanya/chaitanya-video.mp4",
     videoTitle: "",
@@ -682,7 +763,28 @@ One who thinks himself lower than the grass, who is more tolerant than a tree, a
   {
     name: "Punya",
     folder: "punya",
-    photos: [],
+    photos: [
+  "assets/punya/punya-photo-01.webp",
+  "assets/punya/punya-photo-02.webp",
+  "assets/punya/punya-photo-03.webp",
+  "assets/punya/punya-photo-04.webp",
+  "assets/punya/punya-photo-05.webp",
+  "assets/punya/punya-photo-06.webp",
+  "assets/punya/punya-photo-07.webp",
+  "assets/punya/punya-photo-08.webp",
+  "assets/punya/punya-photo-09.webp",
+  "assets/punya/punya-photo-10.webp",
+  "assets/punya/punya-photo-11.webp",
+  "assets/punya/punya-photo-12.webp",
+  "assets/punya/punya-photo-13.webp",
+  "assets/punya/punya-photo-14.webp",
+  "assets/punya/punya-photo-15.webp",
+  "assets/punya/punya-photo-16.webp",
+  "assets/punya/punya-photo-17.webp",
+  "assets/punya/punya-photo-18.webp",
+  "assets/punya/punya-photo-19.webp",
+  "assets/punya/punya-photo-20.webp"
+],
     video: "assets/punya/punya-video.mp4",
     videoTitle: "",
     letter: `10 Years, Countless Memories & A Bond Beyond Lifetimes ❤️✨️
@@ -744,7 +846,13 @@ PS Dhamki: Agar abi b tuje samaj nai aaya ki what is your value in my life, toh 
   {
     name: "Krishna Priya",
     folder: "krishna-priya",
-    photos: [],
+    photos: [
+  "assets/krishnapriya/krishnapriya-photo-01.webp",
+  "assets/krishnapriya/krishnapriya-photo-02.webp",
+  "assets/krishnapriya/krishnapriya-photo-03.webp",
+  "assets/krishnapriya/krishnapriya-photo-04.webp",
+  "assets/krishnapriya/krishnapriya-photo-05.webp"
+],
     video: "",
     videoTitle: "A special message from Krishna Priya 💜",
     letter: `Hare Krsnaaa 
@@ -841,7 +949,8 @@ My bond with Suchi has been since the time I was an innocent little girl. Althou
     photos: [
   "assets/ekta/ekta-photo-01.webp",
   "assets/ekta/ekta-photo-02.webp",
-  "assets/ekta/ekta-photo-03.webp"
+  "assets/ekta/ekta-photo-03.webp",
+  "assets/ekta/ekta-photo-04.webp"
 ],
     video: "assets/ekta/ekta-video.mp4",
     videoTitle: "",
@@ -941,7 +1050,14 @@ nāsty eva gatir anyathā</i>
   "assets/heena/heena-photo-13.webp",
   "assets/heena/heena-photo-14.webp",
   "assets/heena/heena-photo-15.webp",
-  "assets/heena/heena-photo-16.webp"
+  "assets/heena/heena-photo-16.webp",
+  "assets/heena/heena-photo-17.webp",
+  "assets/heena/heena-photo-18.webp",
+  "assets/heena/heena-photo-19.webp",
+  "assets/heena/heena-photo-20.webp",
+  "assets/heena/heena-photo-21.webp",
+  "assets/heena/heena-photo-22.webp",
+  "assets/heena/heena-photo-23.webp"
 ],
     video: "",
     videoTitle: "",
@@ -1043,7 +1159,8 @@ Even before my spiritual master gave me the name Anandini, Tatiana had already w
     name: "Kashish",
     folder: "kashish",
     photos: [
-  "assets/kashish/kashish-photo-01.webp"
+  "assets/kashish/kashish-photo-01.webp",
+  "assets/kashish/kashish-photo-02.webp"
 ],
     video: "",
     videoTitle: "",
@@ -1129,7 +1246,12 @@ A person who has broader intelligence, whether he be full of all material desire
   "assets/lokapallika/lokapallika-photo-02.webp",
   "assets/lokapallika/lokapallika-photo-03.webp",
   "assets/lokapallika/lokapallika-photo-04.webp",
-  "assets/lokapallika/lokapallika-photo-05.webp"
+  "assets/lokapallika/lokapallika-photo-05.webp",
+  "assets/lokapallika/lokapallika-photo-06.webp",
+  "assets/lokapallika/lokapallika-photo-07.webp",
+  "assets/lokapallika/lokapallika-photo-08.webp",
+  "assets/lokapallika/lokapallika-photo-09.webp",
+  "assets/lokapallika/lokapallika-photo-10.webp"
 ],
     video: "",
     videoTitle: "A special message from Lokapallika 💜",
@@ -1204,7 +1326,26 @@ const photos = [
   "assets/photos/photo-48.webp",
   "assets/photos/photo-49.webp",
   "assets/photos/photo-50.webp",
-  "assets/photos/photo-51.webp"
+  "assets/photos/photo-51.webp",
+  "assets/photos/photo-52.webp",
+  "assets/photos/photo-53.webp",
+  "assets/photos/photo-54.webp",
+  "assets/photos/photo-55.webp",
+  "assets/photos/photo-56.webp",
+  "assets/photos/photo-57.webp",
+  "assets/photos/photo-58.webp",
+  "assets/photos/photo-59.webp",
+  "assets/photos/photo-60.webp",
+  "assets/photos/photo-61.webp",
+  "assets/photos/photo-62.webp",
+  "assets/photos/photo-63.webp",
+  "assets/photos/photo-64.webp",
+  "assets/photos/photo-65.webp",
+  "assets/photos/photo-66.webp",
+  "assets/photos/photo-67.webp",
+  "assets/photos/photo-68.webp",
+  "assets/photos/photo-69.webp",
+  "assets/photos/photo-70.webp"
 ];
 
 
@@ -1882,7 +2023,9 @@ const homepageMusic = "assets/music/home-music.mp3";
 const individualMusic = {
   "Yasha": "assets/yasha/yasha-music.mp3",
   "Shefali": "assets/shefali/shefali-music.mp3",
+  "Radhika": "assets/radhika/radhika-music.mp3",
   "Vandana": "assets/vandana/vandana-music.mp3",
+  "Pankti": "assets/pankti/pankti-music.mp3",
   "Diya": "assets/diya/diya-music.mp3",
   "Malavika": "assets/malavika/malavika-music.mp3",
   "Jarna": "assets/jarna/jarna-music.mp3",
